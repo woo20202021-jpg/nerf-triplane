@@ -1,0 +1,3 @@
+[submodule "external/eg3d"]
+	path = external/eg3d
+	url = https://github.com/NVlabs/eg3d.git
